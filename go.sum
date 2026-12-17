@@ -1,0 +1,6 @@
+github.com/ebitengine/purego v0.11.3 h1:OB+JLpdm7ioymhyA+6s5kbb/uOuYycAgL8NNTFc5MLg=
+github.com/ebitengine/purego v0.11.3/go.mod h1:DCHPP08djqhNSoTfImcnHYQRZmd0qhakvrozqaEYhGQ=
+github.com/google/flatbuffers v25.12.19+incompatible h1:haMV2JRRJCe1998HeW/p0X9UaMTK6SDo0ffLn2+DbLs=
+github.com/google/flatbuffers v25.12.19+incompatible/go.mod h1:1AeVuKshWv4vARoZatz6mlQ0JxURH0Kv5+zNeJKJCa8=
+github.com/mattn/go-litert v0.0.0-20261212020610-4a2a6e147d0d h1:Op5a6rAdxgLWgqPfcnCVhuiaw11K5gERKtKUYO3f3A4=
+github.com/mattn/go-litert v0.0.0-20261212020610-4a2a6e147d0d/go.mod h1:hyDRP7F7bFjbWihOT0ThlsZWlWXks9aSJWPUUkES+jo=
